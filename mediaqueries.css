@@ -1,5 +1,14 @@
 /* ── RESPONSIVE ── */
+@media (max-width: 1280px) {
+  .nav-links { gap: 1.6rem; }
+  .projects-grid { grid-template-columns: 1fr 1fr; }
+  .by-wall { grid-template-columns: repeat(3, 1fr); }
+}
+
 @media (max-width: 1024px) {
+  .nav-links { display: none; }
+  .hamburger-btn { display: flex; }
+  .beyond-btn-compact { display: inline-flex; }
   #hero { flex-direction: column; text-align: center; padding-top: calc(var(--nav-h) + 2rem); gap: 3rem; }
   .hero-img-wrap img { width: 260px; height: 300px; }
   .hero-tagline { margin: 0 auto 2rem; }
@@ -12,6 +21,12 @@
   .projects-grid { grid-template-columns: 1fr 1fr; }
   .certs-grid { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
+  .beyond { clip-path: circle(0% at calc(100% - 110px) 36px); }
+  body.beyond-open .beyond { clip-path: circle(150% at calc(100% - 110px) 36px); }
+  .by-hero { grid-template-columns: 1fr; gap: 3rem; min-height: auto; }
+  .polaroid-hero { max-width: 260px; }
+  .by-notes { grid-template-columns: 1fr; }
+  .by-now-list { grid-template-columns: 1fr 1fr; }
 }
 
 @media (max-width: 768px) {
@@ -21,9 +36,22 @@
   #hero { padding: calc(var(--nav-h) + 1.5rem) 5% 3rem; }
   .projects-grid { grid-template-columns: 1fr; }
   footer { flex-direction: column; text-align: center; }
+  .beyond section { padding: 3rem 5%; }
+  .by-bar { padding: 0.9rem 5%; }
+  .by-bar-mark { font-size: 0.75rem; }
+  .by-wall { grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .by-insta { grid-template-columns: repeat(3, 1fr); }
 }
 
 @media (max-width: 480px) {
+  .nav-logo { font-size: 1.2rem; }
   .about-cards { grid-template-columns: 1fr; }
   .skills-grid { grid-template-columns: 1fr; }
+  .by-now-list { grid-template-columns: 1fr; }
+  .cert-view { display: none; }
+}
+
+@media (max-width: 360px) {
+  .bb-long { display: none; }
+  .bb-short { display: inline; }
 }

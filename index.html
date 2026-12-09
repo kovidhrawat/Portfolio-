@@ -7,7 +7,7 @@
   <title>Kovidh Rawat — Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=Caveat:wght@500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="mediaqueries.css">
   <link rel="stylesheet" href="assets/chatbot.css">
@@ -23,13 +23,25 @@
       <li><a href="#projects">Projects</a></li>
       <li><a href="#certifications">Certifications</a></li>
       <li><a href="#contact">Contact</a></li>
+      <li class="nav-divider" aria-hidden="true"></li>
+      <li><a href="#beyond" class="beyond-btn"><span class="beyond-btn-dot"></span>Beyond the Code</a></li>
     </ul>
-    <button class="hamburger-btn" id="hamburger" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
+    <div class="nav-right">
+      <a href="#beyond" class="beyond-btn beyond-btn-compact" aria-label="Beyond the Code — the personal side">
+        <span class="beyond-btn-dot"></span>
+        <span class="bb-long">Beyond the Code</span><span class="bb-short">Beyond</span>
+      </a>
+      <button class="hamburger-btn" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </nav>
 
   <div class="mobile-menu" id="mobileMenu">
+    <a href="#beyond" class="beyond-btn beyond-btn-mobile" onclick="closeMobile()">
+      <span class="beyond-btn-dot"></span>
+      <span>Beyond the Code<small>The off-the-clock side of me →</small></span>
+    </a>
     <a href="#about" onclick="closeMobile()">About</a>
     <a href="#experience" onclick="closeMobile()">Experience</a>
     <a href="#projects" onclick="closeMobile()">Projects</a>
@@ -80,14 +92,15 @@
     <h2 class="section-title reveal">About Me</h2>
     <div class="about-grid">
       <div class="reveal">
-        <img src="./assets/about-pic.png" alt="Kovidh Rawat" class="about-img" />
+        <img src="./assets/about-pic.jpg" alt="Kovidh Rawat" class="about-img" loading="lazy" />
       </div>
       <div>
         <div class="about-cards reveal">
           <div class="about-card">
             <div class="about-card-icon">🎓</div>
             <h3>Education</h3>
-            <p>BCA — GGSIPU<br><small style="color:var(--text-muted); font-size:0.78rem;">CGPA 8.4/10 · 2022–2025</small></p>
+            <p>MCA — Manipal Institute of Technology<br><small style="color:var(--text-muted); font-size:0.78rem;">Pursuing · 2026–Present</small></p>
+            <p style="margin-top:0.6rem;">BCA — GGSIPU<br><small style="color:var(--text-muted); font-size:0.78rem;">CGPA 8.4/10 · 2022–2025</small></p>
           </div>
           <div class="about-card">
             <div class="about-card-icon">💼</div>
@@ -102,7 +115,7 @@
           <div class="about-card">
             <div class="about-card-icon">🤖</div>
             <h3>Interests</h3>
-            <p>AI / ML<br><small style="color:var(--text-muted); font-size:0.78rem;">Computer Vision · LLMs</small></p>
+            <p>AI / ML · iOS Development<br><small style="color:var(--text-muted); font-size:0.78rem;">Computer Vision · LLMs · Swift Apps</small></p>
           </div>
         </div>
         <p class="about-bio reveal">
@@ -111,7 +124,9 @@
           to crafting computer vision systems that detect parking spaces in real-time — I thrive on problems that 
           challenge both my engineering and creative thinking. I believe in clean, purposeful code that's built to 
           scale. Whether it's a React dashboard, a Flutter mobile app, or an ML pipeline, I bring the same 
-          intentionality to every layer of the stack. Let's build something meaningful together.
+          intentionality to every layer of the stack. Lately I've been diving into native iOS development, building
+          projects in Swift and Objective-C with Xcode to bring that same care to Apple platforms.
+          Let's build something meaningful together.
         </p>
       </div>
     </div>
@@ -175,7 +190,14 @@
           <div class="skill-item">
             <div class="skill-dot"></div>
             <div class="skill-info">
-              <div class="skill-name">C / C++ / Java</div>
+              <div class="skill-name">Swift / Objective-C</div>
+              <div class="skill-level">iOS · Learning &amp; Building</div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-dot"></div>
+            <div class="skill-info">
+              <div class="skill-name">C / C++</div>
               <div class="skill-level">Basic–Intermediate</div>
             </div>
           </div>
@@ -251,6 +273,20 @@
               <div class="skill-level">Daily Driver</div>
             </div>
           </div>
+          <div class="skill-item">
+            <div class="skill-dot"></div>
+            <div class="skill-info">
+              <div class="skill-name">Xcode</div>
+              <div class="skill-level">iOS Development</div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-dot"></div>
+            <div class="skill-info">
+              <div class="skill-name">Final Cut Pro</div>
+              <div class="skill-level">Intermediate</div>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -268,12 +304,14 @@
             <div class="work-location">📍 MA, USA · Remote</div>
           </div>
           <div>
-            <div class="work-role">Software Developer</div>
+            <div class="work-role">Software Developer, AI &amp; Product Engineering</div>
             <ul class="work-bullets">
-              <li>Contributed to Vezma.AI, Intelligent Caregiver app &amp; Admin Portal — a healthcare technology ecosystem</li>
+              <li>Contributed to Vezma.AI, the IntelliCare365 Care app &amp; Admin Portal — a healthcare technology ecosystem</li>
+              <li>Engineered nurse and admin mobile features across the app ecosystem using Flutter/Dart, implementing deep-linked document flows, Syncfusion PDF viewing, and digital signature capture backed by NoSQL (Firestore/Storage)</li>
+              <li>Architected scalable backend data pipelines using Python and Firebase Cloud Functions to query 25+ PostgreSQL tables into a unified data model, mapping data across 50+ AcroForm PDF templates with persistent Firestore state sync — reducing manual form-filling effort by 85–90%</li>
+              <li>Designed and optimized modular application architectures across interconnected mobile and web modules, improving UI/UX responsiveness, state management, and end-to-end app performance</li>
               <li>Built AI-powered audio processing, speech-to-text, and automated medical documentation features</li>
-              <li>Developed interconnected modules synchronizing patient, caregiver &amp; admin data for centralized visibility</li>
-              <li>Performed feature validation, regression &amp; cross-platform testing ensuring stability across all three apps</li>
+              <li>Diagnosed and resolved critical production issues across patient intake, enrollment, and document workflows — fixing data mapping mismatches, navigation logic errors, and Flutter toolchain/dependency upgrades to keep releases reliable</li>
             </ul>
           </div>
         </div>
@@ -285,10 +323,11 @@
             <div class="work-location">📍 Delhi, India</div>
           </div>
           <div>
-            <div class="work-role">Web Developer</div>
+            <div class="work-role">AI Automation Developer</div>
             <ul class="work-bullets">
+              <li>Built responsive web applications using HTML, CSS, JavaScript, React, and .NET with backend database integration, incorporating AI-driven security enhancements and anomaly detection to strengthen site security</li>
+              <li>Developed AI-powered workflow automation solutions that minimized human intervention and reduced processing time, increasing operational efficiency by 60–80%</li>
               <li>Developed and deployed a fully functional internal webpage for the IT department</li>
-              <li>Managed and optimized backend database for seamless data handling and integration</li>
             </ul>
           </div>
         </div>
@@ -371,6 +410,35 @@
 
       <div class="project-card reveal">
         <div class="project-thumb">
+          <div style="width:100%;height:100%;background:linear-gradient(135deg,#fdf2f8,#fbcfe8);display:flex;align-items:center;justify-content:center;">
+            <div style="text-align:center;">
+              <div style="font-size:3rem;margin-bottom:0.5rem;">🩺</div>
+              <div style="font-size:0.75rem;font-weight:600;color:#be185d;letter-spacing:0.05em;">CAREGIVER APP</div>
+            </div>
+          </div>
+          <div class="project-overlay"></div>
+          <div class="project-thumb-label">Live</div>
+        </div>
+        <div class="project-body">
+          <h3>IntelliCare365 Care</h3>
+          <p>The nurse- and caregiver-facing app of the IntelliCare365 ecosystem — deep-linked document review flows, in-app PDF viewing, and digital signature capture, with auto-filled forms generated from a unified patient data model.</p>
+          <div class="project-tags">
+            <span class="project-tag">Flutter</span>
+            <span class="project-tag">Firebase</span>
+            <span class="project-tag">PostgreSQL</span>
+            <span class="project-tag">Healthcare</span>
+          </div>
+          <div class="project-links">
+            <a href="https://care.intellicare365.com/" target="_blank" rel="noopener" class="project-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Live Demo
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-thumb">
           <div style="width:100%;height:100%;background:linear-gradient(135deg,#fef9ec,#fde68a);display:flex;align-items:center;justify-content:center;">
             <div style="text-align:center;">
               <div style="font-size:3rem;margin-bottom:0.5rem;">🛍️</div>
@@ -409,25 +477,35 @@
     <p class="section-label reveal">Verified Learning</p>
     <h2 class="section-title reveal">Certifications</h2>
     <div class="certs-grid">
-      <div class="cert-card reveal">
-        <div class="cert-icon">🤖</div>
-        <div>
-          <div class="cert-name">Generative AI</div>
-          <div class="cert-issuer">HCL &amp; Intel · IIT Delhi · March 2025</div>
+      <a href="./assets/certificates/meta-ios-development.pdf" target="_blank" rel="noopener" class="cert-card cert-card-link reveal">
+        <div class="cert-icon">📱</div>
+        <div class="cert-text">
+          <div class="cert-name">Introduction to iOS Mobile Application Development</div>
+          <div class="cert-issuer">Meta · Coursera · December 2026</div>
         </div>
-      </div>
+        <span class="cert-view">View ↗</span>
+      </a>
+      <a href="./assets/certificates/intro-to-claude-ai.pdf" target="_blank" rel="noopener" class="cert-card cert-card-link reveal">
+        <div class="cert-icon">✨</div>
+        <div class="cert-text">
+          <div class="cert-name">Intro to Claude AI</div>
+          <div class="cert-issuer">Scrimba · Coursera · July 2026</div>
+        </div>
+        <span class="cert-view">View ↗</span>
+      </a>
+      <a href="./assets/certificates/generative-ai-iit-delhi.pdf" target="_blank" rel="noopener" class="cert-card cert-card-link reveal">
+        <div class="cert-icon">🤖</div>
+        <div class="cert-text">
+          <div class="cert-name">Generative AI</div>
+          <div class="cert-issuer">GUVI-HCL &amp; Intel · IIT Delhi (Tryst'25) · March 2025</div>
+        </div>
+        <span class="cert-view">View ↗</span>
+      </a>
       <div class="cert-card reveal">
         <div class="cert-icon">🐍</div>
-        <div>
+        <div class="cert-text">
           <div class="cert-name">Programming with Python</div>
           <div class="cert-issuer">Coursera · June 2025</div>
-        </div>
-      </div>
-      <div class="cert-card reveal">
-        <div class="cert-icon">✨</div>
-        <div>
-          <div class="cert-name">Intro to Claude AI</div>
-          <div class="cert-issuer">Scrimba &amp; Coursera · June 2026</div>
         </div>
       </div>
     </div>
@@ -500,6 +578,120 @@
     </ul>
   </footer>
 
+  <!-- BEYOND THE CODE — personal mode (opened via #beyond, same page, separate screen) -->
+  <div id="beyond" class="beyond" role="dialog" aria-modal="true" aria-labelledby="beyondTitle" aria-hidden="true" tabindex="-1">
+    <header class="by-bar">
+      <a href="#hero" class="by-back" data-beyond-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Back to work
+      </a>
+      <span class="by-bar-mark">kovidh<span>.offTheClock()</span></span>
+    </header>
+
+    <section class="by-hero">
+      <div class="by-hero-text">
+        <p class="by-eyebrow">// Beyond the Code</p>
+        <h2 id="beyondTitle" class="by-title">Hi, I'm the guy<br><em>behind the commits.</em></h2>
+        <p class="by-lead">
+          Born in Delhi, raised for 16 years in Doha, Qatar, and now back in India, exploring it one trip at a time.
+          When I'm not shipping code, you'll find me on two wheels, on a football pitch, in the gym, or deep in a
+          story-driven game on my PS5.
+        </p>
+        <ul class="by-chips">
+          <li>🏍️ Biker at heart</li>
+          <li>⚽ Weekend footballer</li>
+          <li>🏏 Ex U-19 cricketer, Qatar</li>
+          <li>🎬 Video editor</li>
+          <li>🎮 PS5 story games</li>
+          <li>✈️ Exploring India</li>
+          <li>🦇 Team Batman</li>
+        </ul>
+      </div>
+      <figure class="polaroid polaroid-hero">
+        <img src="./assets/about-pic.jpg" alt="Kovidh, off the clock" loading="lazy" />
+        <figcaption>me, mid-thought</figcaption>
+      </figure>
+    </section>
+
+    <!-- SNAPSHOTS — swap each .polaroid-empty for <figure class="polaroid"><img src="assets/personal/....jpg"><figcaption>…</figcaption></figure> -->
+    <section class="by-section">
+      <div class="by-head">
+        <h3>Snapshots</h3>
+        <p>School, college, the road, and everything in between.</p>
+      </div>
+      <div class="by-wall">
+        <figure class="polaroid polaroid-empty"><div class="ph">🕌</div><figcaption>school days · Doha</figcaption></figure>
+        <figure class="polaroid polaroid-empty"><div class="ph">🎓</div><figcaption>BCA · GGSIPU</figcaption></figure>
+        <figure class="polaroid polaroid-empty"><div class="ph">🏛️</div><figcaption>MCA · MIT Manipal</figcaption></figure>
+        <figure class="polaroid polaroid-empty"><div class="ph">🏍️</div><figcaption>on two wheels</figcaption></figure>
+        <figure class="polaroid polaroid-empty"><div class="ph">⚽</div><figcaption>sunday football</figcaption></figure>
+        <figure class="polaroid polaroid-empty"><div class="ph">🗺️</div><figcaption>somewhere in India</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- NOTES / BLOG — placeholder posts; point href at real posts when written -->
+    <section class="by-section">
+      <div class="by-head">
+        <h3>Notes</h3>
+        <p>Things I'm thinking about, building, or learning.</p>
+      </div>
+      <div class="by-notes">
+        <article class="by-note">
+          <span class="by-note-tag">Draft</span>
+          <h4>From Doha to Delhi: growing up between two homes</h4>
+          <p>What 16 years abroad taught me about adapting, and why moving back mid-school was worth it.</p>
+          <span class="by-note-meta">Coming soon</span>
+        </article>
+        <article class="by-note">
+          <span class="by-note-tag">Draft</span>
+          <h4>Learning Swift as a Flutter developer</h4>
+          <p>Notes from my first iOS projects: what carried over from Dart, and what didn't.</p>
+          <span class="by-note-meta">Coming soon</span>
+        </article>
+        <article class="by-note">
+          <span class="by-note-tag">Draft</span>
+          <h4>What healthcare software taught me about shipping carefully</h4>
+          <p>When a bug means a nurse can't sign a document, you start to test differently.</p>
+          <span class="by-note-meta">Coming soon</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM — replace tiles with real post images/links -->
+    <section class="by-section">
+      <div class="by-head">
+        <h3>On the 'gram</h3>
+        <p>Bikes, travel, and the occasional edit.</p>
+      </div>
+      <div class="by-insta">
+        <a href="https://www.instagram.com/kovidhrawat/" target="_blank" rel="noopener" class="by-insta-tile">🏍️</a>
+        <a href="https://www.instagram.com/kovidhrawat/" target="_blank" rel="noopener" class="by-insta-tile">🌄</a>
+        <a href="https://www.instagram.com/kovidhrawat/" target="_blank" rel="noopener" class="by-insta-tile">🎬</a>
+        <a href="https://www.instagram.com/kovidhrawat/" target="_blank" rel="noopener" class="by-insta-tile">⚽</a>
+        <a href="https://www.instagram.com/kovidhrawat/" target="_blank" rel="noopener" class="by-insta-tile">🎨</a>
+        <a href="https://www.instagram.com/kovidhrawat/" target="_blank" rel="noopener" class="by-insta-tile">🏋️</a>
+      </div>
+      <a href="https://www.instagram.com/kovidhrawat/" target="_blank" rel="noopener" class="by-insta-follow">Follow @kovidhrawat ↗</a>
+    </section>
+
+    <section class="by-section by-now">
+      <div class="by-head">
+        <h3>/now</h3>
+        <p>What I'm up to these days.</p>
+      </div>
+      <dl class="by-now-list">
+        <div><dt>Building</dt><dd>Native iOS side projects in Swift</dd></div>
+        <div><dt>Studying</dt><dd>MCA at Manipal Institute of Technology</dd></div>
+        <div><dt>Training</dt><dd>Gym, 5–6 days a week</dd></div>
+        <div><dt>Planning</dt><dd>Starting a motorcycle content channel</dd></div>
+      </dl>
+    </section>
+
+    <footer class="by-footer">
+      <a href="#hero" class="by-back by-back-lg" data-beyond-close>← Back to the professional side</a>
+    </footer>
+  </div>
+
   <!-- CHATBOT -->
   <button id="chatbot-toggle" class="chatbot-toggle" aria-label="Open chat">
     <svg class="icon-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
@@ -553,6 +745,47 @@
       });
     }, { threshold: 0.12 });
     reveals.forEach(el => observer.observe(el));
+
+    // Beyond the Code — personal screen, kept in the URL as #beyond so Back works
+    const beyond = document.getElementById('beyond');
+    let beyondPushed = false;
+    let savedScroll = 0;
+    function setBeyond(open) {
+      if (open === document.body.classList.contains('beyond-open')) return;
+      if (open) {
+        savedScroll = window.scrollY;
+        document.body.classList.add('beyond-open');
+        beyond.setAttribute('aria-hidden', 'false');
+        beyond.scrollTop = 0;
+        beyond.focus({ preventScroll: true });
+      } else {
+        document.body.classList.remove('beyond-open');
+        beyond.setAttribute('aria-hidden', 'true');
+        window.scrollTo(0, savedScroll);
+      }
+    }
+    document.querySelectorAll('a[href="#beyond"]').forEach(a => a.addEventListener('click', e => {
+      e.preventDefault();
+      if (location.hash !== '#beyond') { history.pushState(null, '', '#beyond'); beyondPushed = true; }
+      setBeyond(true);
+    }));
+    function closeBeyond() {
+      if (beyondPushed) { beyondPushed = false; history.back(); return; }
+      history.replaceState(null, '', location.pathname + location.search);
+      setBeyond(false);
+    }
+    document.querySelectorAll('[data-beyond-close]').forEach(a => a.addEventListener('click', e => {
+      e.preventDefault();
+      closeBeyond();
+    }));
+    window.addEventListener('popstate', () => {
+      beyondPushed = false;
+      setBeyond(location.hash === '#beyond');
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && document.body.classList.contains('beyond-open')) closeBeyond();
+    });
+    if (location.hash === '#beyond') setBeyond(true);
 
     // Nav shadow on scroll
     window.addEventListener('scroll', () => {
